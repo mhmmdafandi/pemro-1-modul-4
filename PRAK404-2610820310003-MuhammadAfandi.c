@@ -1,20 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
+
 int main(){
-
-
     int pilihan;
     float nilai_1;
     float nilai_2;
     float hasil;
     char *operasi;
+
     do{
-        printf("\nPilih Program\n1. Penjumlahan\n2. Pengurangan\n3. Perkalian\n4. Pembagian\n5. Exit\n\n");
+        printf("\nPilih program\n1. Penjumlahan\n2. Pengurangan\n3. Perkalian\n4. Pembagian\n5. Exit\n\n");
         printf("Masukkan Pilihan : ");
         scanf("%d", &pilihan);
 
         if(pilihan == 5){
-        printf("Terima kasih sudah menggunakan kalkulator MUHAMMAD AFANDI\n");
+            printf("Terimakasih, telah menggunakan kalkulator MUHAMMAD AFANDI\n");
             break;
         }
         if(pilihan < 1 || pilihan > 5){
@@ -34,8 +34,6 @@ int main(){
             }
         }
         while (nilai_2 == 0);
-        
-        
 
         switch (pilihan)
         {
@@ -59,7 +57,7 @@ int main(){
             continue;
         }
 
-        printf("Hasil %s antara %.2f dan %.2f adalah %.2f\n", operasi, nilai_1, nilai_2, hasil);
+        printf("Hasil %s antara %.2f dengan %.2f adalah %.2f\n", operasi, nilai_1, nilai_2, hasil);
         continue;
     }
     while (pilihan != 5);
